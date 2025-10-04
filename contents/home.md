@@ -11,7 +11,7 @@ He is currently pursuing a Bachelor’s degree in Computer Science and Technolog
 Email: thrive309309 [at] gmail.com
 
 #### Education
-M.E. in Intelligent Science and Technology, Anhui Agricultural University, Starting 2026.\
+M.E. in Intelligent Science and Technology, China Agricultural University, Starting 2026.\
 B.E. in Computer Science and Technology, Anhui Agricultural University, 2022—present.
 
 #### Research Interests
