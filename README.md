@@ -1,67 +1,48 @@
-
-
-
-
-# A simple Github Pages template for personal academic websites.
-
-<!-- ## Preview
-[![Screenshot of the Website](https://raw.githubusercontent.com/senli1073/senli1073.github.io/main/screenshot_full.png)](https://senli1073.github.io/) -->
-
+# Wancheng Zhang's Personal Website
 
 ## Introduction
-这是一个**通用的个人主页模板**，基于 [Sen Li 的学术主页模板](https://github.com/senli1073/senli1073.github.io) 进行修改。
 
-This personal academic website template is based on [bootstrap](https://github.com/StartBootstrap/startbootstrap-new-age).
+Welcome to the source code of my personal academic website.
 
-The template is designed to integrate Markdown files as content input.  There's no need to compile the webpage before deployment.  Upon loading, the Markdown files are automatically parsed and embedded into the page.
+This website has been entirely redesigned with a focus on modern web aesthetics, minimalism, and high performance. It operates as a pure frontend mult-page application (MPA) built without complex build steps or heavy frameworks.
 
-This template supports LaTeX formula input. You can use `$...$` and `\(...\)` as delimiters for inline-math, or use `$$...$$` and `\[...\]` as delimiters for display-math. Macros such as `\ref{...}`, `\eqref{...}`, and `\begin{equation}...\end{equation}` are also supported. See [MathJax](https://docs.mathjax.org/en/latest/index.html) for more details.
+:milky_way: **Demo:** [https://zhangwancheng18.github.io/](https://zhangwancheng18.github.io/)
 
-:milky_way: Demo: https://zhangwancheng18.github.io/
+## Key Features
 
+- **Multi-Page Architecture**: Divided into distinct logical sections (`index.html`, `publications.html`, `awards.html`) for cleaner navigation and SEO optimization.
+- **Zero-Build Step**: Directly uses raw HTML, CSS, and JS. No Webpack, Vite, Node.js or static site generators required.
+- **Client-Side i18n (Internationalization)**: Real-time, flicker-free switching between English (`en`) and Chinese (`zh`) managed natively through JavaScript objects and `localStorage`.
+- **Dark/Light Mode**: Smooth transitions between theme modes utilizing CSS variables and `data-theme` attributes.
+- **Premium Aesthetics**: Incorporates modern design practices like Glassmorphism, smooth `cubic-bezier` hover micro-animations, and rich typography using the `Inter` font family.
 
-## Getting Start
-### 1. Fork this repository
-The repository name should be `<username>.github.io`, which will also be your website's URL.
+## Repository Structure
 
-
-### 2. Edit page content
-
-(1) Go to the folder where you want to store your project, and clone the new repository:
-```
-git clone https://github.com/<username>/<username>.github.io.git
-```
-The directory structure is as follows:
-
-```.
-.
-├── contents
-└── static
-    ├── assets
-    │   └── img
-    ├── css
-    └── js
-```
-
-(2) Modify the content of each section, which corresponds to `contents/*.md`.
-
-(3) Adjust the title, copyright information, and other text of the website in `contents/config.yml`
-
-(4) Replace background image and photo with new ones for your web pages in `static/assets/img/`
-
-(5) Push it: 
-```
-git commit -am 'init'
-git push
+```text
+📦 zhangwancheng18.github.io
+ ┣ 📂 assets
+ ┃ ┣ 📂 css
+ ┃ ┃ ┗ 📜 style.css         # Core design system and theme variables
+ ┃ ┣ 📂 img
+ ┃ ┃ ┗ 📜 photo.jpg         # Profile avatar
+ ┃ ┗ 📂 js
+ ┃   ┣ 📜 lang.js           # Comprehensive i18n dictionary for both languages
+ ┃   ┗ 📜 main.js           # Logic handling theme toggles and language updates
+ ┣ 📜 index.html            # Home & Biography Page
+ ┣ 📜 publications.html     # Publications & Research Page
+ ┣ 📜 awards.html           # Honors & Awards Page
+ ┣ 📜 git-tutorial.md       # A personal learning guide on Git basics
+ ┗ 📜 README.md             # This file
 ```
 
+## How to Edit Content
 
-### 3. Enjoy
-
-Fire up a browser and go to `https://<username>.github.io`
-
-
+To update the textual information on the website (e.g., adding a new publication or award):
+1. Open `assets/js/lang.js`.
+2. Locate the respective language object (`en` or `zh`).
+3. Modify the existing string or add a new key-value pair.
+4. If adding a new element, insert the corresponding `data-i18n="your.new.key"` attribute in the target `.html` file.
 
 ## License
 
-Copyright Sen Li, 2023. Licensed under an MIT license. You can copy and mess with this template.
+Copyright 2025, Wancheng Zhang. All Rights Reserved.
