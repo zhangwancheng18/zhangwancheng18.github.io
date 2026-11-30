@@ -3,60 +3,186 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wancheng Zhang - Home</title>
+    <title>Wancheng Zhang — Academic Homepage</title>
+    <meta name="description" content="Wancheng Zhang — M.E. Student in Intelligent Science and Technology at China Agricultural University (CAU), researching Text-to-Image and AI Safety.">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="assets/css/style.css">
-    <!-- Icon -->
-    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
+    <script>
+        (function () {
+            var stored = localStorage.getItem("theme");
+            var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+            document.documentElement.setAttribute("data-theme", stored || (dark ? "dark" : "light"));
+        })();
+    </script>
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-            <div class="nav-links">
-                <a href="index.html" class="active" data-i18n="nav.home">Home</a>
-                <a href="publications.html" data-i18n="nav.publications">Publications</a>
-                <a href="awards.html" data-i18n="nav.awards">Awards</a>
-            </div>
-            <div class="nav-controls">
-                <button id="lang-toggle" class="btn-lang">EN / 中</button>
-                <button id="theme-toggle" class="btn-icon">
-                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4.22 2.32a1 1 0 011.415 0l.707.707a1 1 0 01-1.414 1.415l-.708-.708a1 1 0 010-1.414zM18 10a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zm-2.32 4.22a1 1 0 010 1.415l-.707.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.415 0zM10 16a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zm-4.22-2.32a1 1 0 01-1.415 0l-.707-.707a1 1 0 011.414-1.415l.708.708a1 1 0 010 1.414zM2 10a1 1 0 011-1h1a1 1 0 110 2H3a1 1 0 01-1-1zm2.32-4.22a1 1 0 010-1.415l.707-.707a1 1 0 011.414 1.414l-.707.707a1 1 0 01-1.415 0zM10 5a5 5 0 100 10 5 5 0 000-10z" clip-rule="evenodd"></path></svg>
-                </button>
+    <nav class="site-nav" aria-label="Primary navigation">
+        <div class="nav-inner">
+            <a href="#about" class="nav-brand" data-i18n="nav.brand">Wancheng Zhang</a>
+            <div class="nav-right">
+                <div class="nav-links">
+                    <a href="#about" class="active" data-i18n="nav.about">About</a>
+                    <a href="#research" data-i18n="nav.research">Research</a>
+                    <a href="#education" data-i18n="nav.education">Education</a>
+                    <a href="#publications" data-i18n="nav.publications">Publications</a>
+                    <a href="#awards" data-i18n="nav.awards">Awards</a>
+                </div>
+                <div class="nav-controls">
+                    <button id="lang-toggle" class="btn-lang" type="button" aria-label="Switch language">中文</button>
+                    <button id="theme-toggle" class="btn-icon" type="button" aria-label="Toggle color theme">
+                        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" aria-hidden="true">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4.22 2.32a1 1 0 011.415 0l.707.707a1 1 0 01-1.414 1.415l-.708-.708a1 1 0 010-1.414zM18 10a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zm-2.32 4.22a1 1 0 010 1.415l-.707.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.415 0zM10 16a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zm-4.22-2.32a1 1 0 01-1.415 0l-.707-.707a1 1 0 011.414-1.415l.708.708a1 1 0 010 1.414zM2 10a1 1 0 011-1h1a1 1 0 110 2H3a1 1 0 01-1-1zm2.32-4.22a1 1 0 010-1.415l.707-.707a1 1 0 011.414 1.414l-.707.707a1 1 0 01-1.415 0zM10 5a5 5 0 100 10 5 5 0 000-10z" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                </div>
             </div>
         </div>
     </nav>
+
     <main>
-        <section class="profile-section">
-            <div class="profile-img-container">
-                <img src="assets/img/photo.jpg" onerror="this.src='static/assets/img/photo.jpg'" alt="Wancheng Zhang" class="profile-img">
+        <!-- About / Hero -->
+        <section id="about" class="hero">
+            <div class="hero-body">
+                <p class="hero-kicker" data-i18n="hero.affiliation">China Agricultural University</p>
+                <h1 class="hero-name">
+                    <span data-i18n="hero.name">Wancheng Zhang</span><span class="hero-subname" data-i18n="hero.subname">张万成</span>
+                </h1>
+                <p class="hero-role" data-i18n="hero.role">M.E. Student in Intelligent Science and Technology</p>
+                <p class="hero-bio" data-i18n="hero.bio">
+                    I am currently pursuing a Master’s degree in Intelligent Science and Technology at China Agricultural University (CAU), supervised by Assoc. Prof. Juan Wen. Previously, I received my Bachelor’s degree in Computer Science and Technology from Anhui Agricultural University (AAU) in 2026.
+                </p>
+                <div class="hero-actions">
+                    <button id="copy-email-btn" class="pill-action" type="button" title="Click to copy email">
+                        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
+                        </svg>
+                        <span data-i18n="hero.email">zhangwc@cau.edu.cn</span>
+                        <svg class="pill-copy-icon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25"/>
+                        </svg>
+                    </button>
+                    <a href="https://github.com/zhangwancheng18" target="_blank" rel="noopener noreferrer" class="pill-action">
+                        <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                        </svg>
+                        <span data-i18n="hero.github">GitHub</span>
+                    </a>
+                </div>
             </div>
-            <div class="profile-info">
-                <h1 data-i18n="home.name">Wancheng Zhang</h1>
-                <p data-i18n="home.bio">I am currently pursuing a Bachelor’s degree in Computer Science and Technology at Anhui Agricultural University (AAU) and have been recommended for admission to the Master’s program in Intelligent Science and Technology at China Agricultural University (CAU), starting in 2026.</p>
+            <div class="hero-avatar-frame">
+                <img src="assets/img/zwc_sketch.jpg" alt="Wancheng Zhang" class="hero-avatar" width="164" height="164">
             </div>
-        </section>
-        
-        <section class="content-section">
-            <h2 data-i18n="home.contact.title">Contact</h2>
-            <p data-i18n="home.email">thrive309309 [at] gmail.com</p>
         </section>
 
-        <section class="content-section">
-            <h2 data-i18n="home.edu.title">Education</h2>
-            <ul class="styled-list">
-                <li data-i18n="home.edu.master"><strong>M.E. in Intelligent Science and Technology</strong> <br> China Agricultural University, Starting 2026</li>
-                <li data-i18n="home.edu.bachelor"><strong>B.E. in Computer Science and Technology</strong> <br> Anhui Agricultural University, 2022—present</li>
+        <!-- Research Interests -->
+        <section id="research" class="section">
+            <h2 class="section-title" data-i18n="research.title">Research Interests</h2>
+            <div class="research-grid">
+                <article class="research-card">
+                    <div class="research-card-head">
+                        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/>
+                        </svg>
+                        <span data-i18n="research.1.title">Text-to-Image</span>
+                    </div>
+                    <p data-i18n="research.1.desc">Controllable and high-fidelity visual generation with diffusion and multimodal foundation models.</p>
+                </article>
+                <article class="research-card">
+                    <div class="research-card-head">
+                        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+                        </svg>
+                        <span data-i18n="research.2.title">AI Safety</span>
+                    </div>
+                    <p data-i18n="research.2.desc">Safety alignment, content provenance, and robustness of generative AI systems.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section">
+            <h2 class="section-title" data-i18n="edu.title">Education</h2>
+            <ul class="edu-list">
+                <li class="edu-item">
+                    <div class="edu-main">
+                        <h3 data-i18n="edu.master.degree">M.E. in Intelligent Science and Technology</h3>
+                        <p class="edu-meta" data-i18n="edu.master.meta">China Agricultural University (CAU) · <span class="edu-note">Supervised by Assoc. Prof. Juan Wen</span></p>
+                    </div>
+                    <span class="edu-period" data-i18n="edu.master.period">2026 — Present</span>
+                </li>
+                <li class="edu-item">
+                    <div class="edu-main">
+                        <h3 data-i18n="edu.bachelor.degree">B.E. in Computer Science and Technology</h3>
+                        <p class="edu-meta" data-i18n="edu.bachelor.meta">Anhui Agricultural University (AAU) · <span class="edu-note">Recommended for admission to CAU</span></p>
+                    </div>
+                    <span class="edu-period" data-i18n="edu.bachelor.period">2022 — 2026</span>
+                </li>
             </ul>
         </section>
 
-        <section class="content-section">
-            <h2 data-i18n="home.research.title">Research Interests</h2>
-            <p data-i18n="home.research.content">Deep Learning, Artificial Intelligence.</p>
+        <!-- Publications -->
+        <section id="publications" class="section">
+            <h2 class="section-title" data-i18n="pub.title">Publications</h2>
+            <div class="pub-placeholder">
+                <div class="pub-status">
+                    <span class="pub-status-dot" aria-hidden="true"></span>
+                    <span data-i18n="pub.status">Manuscripts in Preparation</span>
+                </div>
+                <p data-i18n="pub.desc">Selected works on Text-to-Image generation and AI Safety are currently in progress and will be updated here upon release.</p>
+            </div>
+        </section>
+
+        <!-- Honors & Awards -->
+        <section id="awards" class="section">
+            <h2 class="section-title" data-i18n="awards.title">Honors &amp; Awards</h2>
+            <ul class="awards-list">
+                <li class="award-item is-highlight">
+                    <div class="award-left">
+                        <span class="award-year">2026</span>
+                        <span class="award-title" data-i18n="awards.1.title">Second-Class Master's Academic Scholarship</span>
+                    </div>
+                    <span class="award-org" data-i18n="awards.1.org">China Agricultural University (CAU)</span>
+                </li>
+                <li class="award-item is-highlight">
+                    <div class="award-left">
+                        <span class="award-year">2025</span>
+                        <span class="award-title" data-i18n="awards.2.title">National Scholarship</span>
+                    </div>
+                    <span class="award-org" data-i18n="awards.2.org">Ministry of Education of China</span>
+                </li>
+                <li class="award-item">
+                    <div class="award-left">
+                        <span class="award-year">2025</span>
+                        <span class="award-title" data-i18n="awards.3.title">First-Prize Scholarship</span>
+                    </div>
+                    <span class="award-org" data-i18n="awards.3.org">Anhui Agricultural University (AAU)</span>
+                </li>
+                <li class="award-item">
+                    <div class="award-left">
+                        <span class="award-year">2025</span>
+                        <span class="award-title" data-i18n="awards.4.title">Merit Student</span>
+                    </div>
+                    <span class="award-org" data-i18n="awards.4.org">Anhui Agricultural University (AAU)</span>
+                </li>
+                <li class="award-item">
+                    <div class="award-left">
+                        <span class="award-year">2024</span>
+                        <span class="award-title" data-i18n="awards.5.title">Third-Prize Scholarship</span>
+                    </div>
+                    <span class="award-org" data-i18n="awards.5.org">Anhui Agricultural University (AAU)</span>
+                </li>
+            </ul>
         </section>
     </main>
-    <footer>
-        <p data-i18n="footer.rights">© 2025 Wancheng Zhang. All Rights Reserved.</p>
+
+    <footer class="site-footer">
+        <p data-i18n="footer.rights">© 2026 Wancheng Zhang. All Rights Reserved.</p>
     </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script src="assets/js/lang.js"></script>
     <script src="assets/js/main.js"></script>
