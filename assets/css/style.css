@@ -466,34 +466,88 @@ main {
    Publications
    ========================================================================== */
 
-.pub-placeholder {
-    padding: 22px 24px;
-    border-radius: 14px;
-    border: 1px dashed var(--border-strong);
-    background-color: var(--surface-subtle);
+.section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
 }
 
-.pub-status {
-    display: inline-flex;
+.section-head .section-title {
+    margin-bottom: 0;
+}
+
+.pub-legend {
+    font-size: 0.8rem;
+    color: var(--text-subtle);
+    white-space: nowrap;
+}
+
+.pub-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.pub-item {
+    padding: 20px 24px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.pub-item:hover {
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+}
+
+.pub-meta-row {
+    display: flex;
     align-items: center;
-    gap: 8px;
-    font-size: 0.84rem;
-    font-weight: 600;
-    color: var(--accent);
+    gap: 10px;
     margin-bottom: 8px;
 }
 
-.pub-status-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background-color: var(--accent);
+.pub-venue {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background-color: var(--accent-soft);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
 }
 
-.pub-placeholder p {
-    font-size: 0.91rem;
+.pub-title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text);
+}
+
+.pub-title sup {
+    font-size: 0.7em;
+    line-height: 0;
+    vertical-align: super;
+}
+
+.pub-authors {
+    margin-top: 6px;
+    font-size: 0.9rem;
     color: var(--text-muted);
-    line-height: 1.7;
+    line-height: 1.6;
+}
+
+.pub-authors strong {
+    color: var(--text);
+    font-weight: 600;
 }
 
 /* ==========================================================================

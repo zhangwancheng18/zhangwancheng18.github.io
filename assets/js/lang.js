@@ -32,8 +32,10 @@ const langData = {
         "edu.bachelor.period": "2022 — 2026",
 
         "pub.title": "Publications",
-        "pub.status": "Manuscripts in Preparation",
-        "pub.desc": "Selected works on Text-to-Image generation and AI Safety are currently in progress and will be updated here upon release.",
+        "pub.legend": "* Corresponding author",
+        "pub.1.venue": "AAAI 2027",
+        "pub.1.title": "S<sup>2</sup>TA: Semantic-Structural Topology Alignment for Backdoor Detection in Text-to-Image Diffusion Models",
+        "pub.1.authors": "<strong>Wancheng Zhang</strong>, Juan Wen*, Wanli Peng",
 
         "awards.title": "Honors & Awards",
         "awards.1.title": "Second-Class Master's Academic Scholarship",
@@ -82,8 +84,10 @@ const langData = {
         "edu.bachelor.period": "2022年 — 2026年",
 
         "pub.title": "发表论著",
-        "pub.status": "研究工作推进中",
-        "pub.desc": "围绕文生图（Text-to-Image）与人工智能安全（AI Safety）的相关研究正在推进与撰写中，后续将在此持续更新。",
+        "pub.legend": "* 通讯作者",
+        "pub.1.venue": "AAAI 2027",
+        "pub.1.title": "S<sup>2</sup>TA: Semantic-Structural Topology Alignment for Backdoor Detection in Text-to-Image Diffusion Models",
+        "pub.1.authors": "<strong>Wancheng Zhang</strong>, Juan Wen*, Wanli Peng",
 
         "awards.title": "荣誉奖项",
         "awards.1.title": "硕士二等学业奖学金",
